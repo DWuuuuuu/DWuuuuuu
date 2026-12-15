@@ -22,14 +22,14 @@ I study what fixing row and column totals implies for individual entries and for
 
 I share first authorship with Zhanliang Wang on MINT-LLM and CoT-RAG, and with Jingye Yang on the reversal curse paper.
 
-| Project | Method | Paper |
-| --- | --- | --- |
-| [MINT-LLM](https://github.com/WGLab/MINT-LLM) | Train a text-only Llama model on GestaltMML’s rankings with odds ratio preference optimization (ORPO). | [Patterns 2026](https://doi.org/10.1016/j.patter.2026.101544) |
-| [CoT-RAG](https://github.com/WGLab/CoT-RAG-LLM-Gene-Prioritization-Disease-Diagnosis) | Compare reasoning and retrieval in five gene-ranking pipelines. Retrieval uses PubMedBERT, FAISS and ColBERTv2. | [Medicine Bulletin 2026](https://doi.org/10.1002/mdb2.70033) |
-| [PhenoGPT](https://github.com/WGLab/PhenoGPT) | Map findings in clinical notes to Human Phenotype Ontology terms with Llama 2 and BioSent2Vec. | [Patterns 2024](https://doi.org/10.1016/j.patter.2023.100887) |
-| [RareDAI](https://github.com/WGLab/RareDAI) | Fine-tune Llama models to explain genetic test recommendations. | [npj Digital Medicine 2026](https://doi.org/10.1038/s41746-026-02733-z) |
-| [Reversal curse](https://github.com/WGLab/Reversal_Curse) | Test whether BERT and GPT can retrieve a learned relation in reverse. | [Patterns 2024](https://doi.org/10.1016/j.patter.2024.101030) |
-| [Integer classification](https://github.com/WGLab/Integer_divsibility) | Compare neural networks with Fourier regression on modular arithmetic. | [Patterns 2023](https://doi.org/10.1016/j.patter.2023.100860) |
+| Code | Method and paper |
+| --- | --- |
+| [MINT-LLM](https://github.com/WGLab/MINT-LLM) | Train a text-only Llama model on GestaltMML’s rankings with odds ratio preference optimization (ORPO). [Patterns 2026](https://doi.org/10.1016/j.patter.2026.101544) |
+| [CoT-RAG](https://github.com/WGLab/CoT-RAG-LLM-Gene-Prioritization-Disease-Diagnosis) | Compare reasoning and retrieval in five gene-ranking pipelines. Retrieval uses PubMedBERT, FAISS and ColBERTv2. [Medicine Bulletin 2026](https://doi.org/10.1002/mdb2.70033) |
+| [PhenoGPT](https://github.com/WGLab/PhenoGPT) | Map findings in clinical notes to Human Phenotype Ontology terms with Llama 2 and BioSent2Vec. [Patterns 2024](https://doi.org/10.1016/j.patter.2023.100887) |
+| [RareDAI](https://github.com/WGLab/RareDAI) | Explain genetic test choices with fine-tuned Llama models. [npj Digital Medicine 2026](https://doi.org/10.1038/s41746-026-02733-z) |
+| [Reversal curse](https://github.com/WGLab/Reversal_Curse) | Test whether BERT and GPT can retrieve a learned relation in reverse. [Patterns 2024](https://doi.org/10.1016/j.patter.2024.101030) |
+| [Integers](https://github.com/WGLab/Integer_divsibility) | Compare neural networks with Fourier regression on modular arithmetic. [Patterns 2023](https://doi.org/10.1016/j.patter.2023.100860) |
 
 ### Research software and products
 
